@@ -51,9 +51,9 @@ Mathematical statistics of the data in DataFrame Like Mean, Min, Max data value
 
 #### Data Frame Properties
 
-We can get DataFrame properties/attributes using below method, like all index, all columns.
+We can get DataFrame properties/attributes using the below method, like all index, all columns.
 
-####data_frame.index
+#### data_frame.index
 
 * Method:
     
@@ -152,7 +152,7 @@ Data Frame Selection means we can select any particular rows, columns or rows in
 
 * Method:
 
-      Return slected row and column from data frame using index 
+      Return selected row and column from the data frame using index 
       
       data_frame.iat[0, 3]
 
@@ -180,7 +180,7 @@ Data Frame Selection means we can select any particular rows, columns or rows in
 
 * Method:
 
-      Return row and cloumn inbetween given range
+      Return row and column in between given range
   
       data_frame.iloc[0:2,0:3]
 
